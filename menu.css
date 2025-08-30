@@ -1,0 +1,101 @@
+/* Reset sedikit biar rapi */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #5B5043;
+    background-image: url("k.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+/* Navbar */
+.container-nav {  
+    color: #e3dfda;
+    padding: 15px 0;
+    text-align: center;
+}
+
+.container-nav h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.nav-links {
+    margin-top: 10px;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: rgb(122, 87, 87);
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #4405f0; 
+}
+
+/* Konten Gambar */
+.container-conten-gambar {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.gambar img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%; /* bikin bulat */
+    border: 4px solid #5B5043; /* bingkai */
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+
+}
+
+.footer-text {
+    color: rgb(132, 83, 43);
+    text-shadow: #5c452b;
+}
+
+.h1 {
+    margin-top: 15px;
+    font-size: 26px;
+    color: #f5efef;
+    
+}
+
+/* Teks jurusan & motivasi */
+.container-conten-gambar p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+/* Footer */
+.footer {
+    margin-top: 100px;
+    background-color: #5B5043;
+    color: rgb(250, 247, 247);
+    text-align: center;
+    padding: 15px;
+    font-size: 20px;
+}
+
+table {
+    margin: 30px auto;
+    border-collapse: collapse;
+    width: 50%;   
+    border-radius: 30px;
+    overflow: hidden; 
+}
+
+td {
+    border: 2px solid #5B5043;
+    padding: 10px;
+    text-align: center;
+    font-style: italic;
+    font-size: 17px;
+    font-weight: bold;
+    background-color: #5B5043;
+}

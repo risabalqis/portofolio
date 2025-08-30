@@ -1,0 +1,115 @@
+/* Reset sedikit biar rapi */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url("k.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+/* Navbar */
+.container-nav {
+    
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+}
+
+.container-nav h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.nav-links {
+    margin-top: 10px;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #2609de; /* warna emas pas hover */
+}
+
+/* Konten Gambar */
+.container-conten-gambar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    text-align: left;
+    margin-top: 30px; 
+}
+
+.gambar img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%; /* bikin bulat */
+    border: 4px solid #5B5043; /* bingkai */
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    
+}
+
+.h1 {
+    margin-top: 15px;
+    font-size: 26px;
+    color: #f2e9e9;
+}
+
+/* Teks jurusan & motivasi */
+.container-conten-gambar p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+/* Footer */
+.footer {
+    margin-top: 100px;
+    background-color: #5B5043;
+    color: white;
+    text-align: center;
+    padding: 10;
+    font-size: 20px;
+}
+.table-box {
+  background-color:#7d8a74;
+  padding: 2rem;
+  border: 1px solid #130c0c;
+  border-radius: 29px;
+  box-shadow: 0 4px 8px rgba(86, 69, 69, 0.819);
+
+}
+
+.table-box table {
+  border-collapse:collapse;
+  width: 100%;
+  
+}
+
+.table-box th,
+.table-box td {
+  border: 1px solid ;
+  padding: 16px 17px;
+  text-align:left;
+  font-family: 'Times New Roman', Times, serif;
+  color: #643f3f;
+}
+
+.table-box th{
+  background-color: #5B5043;;
+  color: rgb(250, 248, 248);
+  font-family:Arial, Helvetica, sans-serif;
+  font-weight:bolder;
+  text-align: center;
+}
